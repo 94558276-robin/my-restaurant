@@ -1,0 +1,408 @@
+{\rtf1\ansi\ansicpg936\cocoartf2870
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <!DOCTYPE html>\
+<html lang="zh-CN">\
+<head>\
+    <meta charset="UTF-8">\
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">\
+    <title>\uc0\u38182 \u33203 \u22346  | \u22269 \u39118 \u38597 \u23476 </title>\
+    <!-- \uc0\u24341 \u20837  Google Fonts \u30340 \u20013 \u25991 \u23383 \u20307 \u65292 \u22686 \u24378 \u22269 \u39118 \u24863  -->\
+    <link rel="preconnect" href="https://fonts.googleapis.com">\
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\
+    <link href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@400;700&display=swap" rel="stylesheet">\
+\
+    <style>\
+        /* ===== CSS \uc0\u26679 \u24335 \u24320 \u22987  ===== */\
+        :root \{\
+            /* \uc0\u23450 \u20041 \u22269 \u39118 \u32418 \u33394 \u31995 \u21464 \u37327  */\
+            --red-primary: #A52A2A;    /* \uc0\u21476 \u20856 \u26837 \u32418  */\
+            --red-secondary: #C0392B;  /* \uc0\u26417 \u30722 \u32418  */\
+            --red-light: #E74C3C;      /* \uc0\u20142 \u32418 \u65288 \u29992 \u20110 \u24378 \u35843 \u65289  */\
+            --gold: #D4AF37;           /* \uc0\u37329 \u33394 \u65288 \u29992 \u20110 \u28857 \u32512 \u65289  */\
+            --bg-cream: #FFF8F0;       /* \uc0\u31859 \u30333 \u32972 \u26223 \u65288 \u23459 \u32440 \u33394 \u65289  */\
+            --text-dark: #333333;\
+            --text-light: #FFFFFF;\
+        \}\
+\
+        * \{\
+            margin: 0;\
+            padding: 0;\
+            box-sizing: border-box;\
+        \}\
+\
+        body \{\
+            font-family: 'Noto Serif SC', serif;\
+            background-color: var(--bg-cream);\
+            color: var(--text-dark);\
+            line-height: 1.6;\
+        \}\
+\
+        /* --- \uc0\u23548 \u33322 \u26639  --- */\
+        header \{\
+            background-color: var(--red-primary);\
+            padding: 1rem 5%;\
+            display: flex;\
+            justify-content: space-between;\
+            align-items: center;\
+            position: sticky;\
+            top: 0;\
+            z-index: 1000;\
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);\
+        \}\
+\
+        .logo \{\
+            font-family: 'Ma Shan Zheng', cursive;\
+            font-size: 2.2rem;\
+            color: var(--gold);\
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);\
+        \}\
+\
+        nav ul \{\
+            list-style: none;\
+            display: flex;\
+        \}\
+\
+        nav ul li \{\
+            margin-left: 2rem;\
+        \}\
+\
+        nav ul li a \{\
+            color: var(--text-light);\
+            text-decoration: none;\
+            font-size: 1.1rem;\
+            transition: color 0.3s;\
+        \}\
+\
+        nav ul li a:hover \{\
+            color: var(--gold);\
+            border-bottom: 2px solid var(--gold);\
+            padding-bottom: 5px;\
+        \}\
+\
+        /* --- \uc0\u20027 \u27178 \u24133  Hero Section --- */\
+        .hero \{\
+            background: linear-gradient(rgba(165, 42, 42, 0.7), rgba(165, 42, 42, 0.7)), \
+                        url('https://images.unsplash.com/photo-1552566626-52f8b828add9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80');\
+            background-size: cover;\
+            background-position: center;\
+            height: 90vh;\
+            display: flex;\
+            flex-direction: column;\
+            justify-content: center;\
+            align-items: center;\
+            text-align: center;\
+            color: var(--text-light);\
+            padding: 0 20px;\
+        \}\
+\
+        .hero h1 \{\
+            font-family: 'Ma Shan Zheng', cursive;\
+            font-size: 4rem;\
+            margin-bottom: 1rem;\
+            letter-spacing: 5px;\
+        \}\
+\
+        .hero p \{\
+            font-size: 1.5rem;\
+            margin-bottom: 2rem;\
+            font-style: italic;\
+        \}\
+\
+        .btn \{\
+            background-color: var(--gold);\
+            color: var(--text-dark);\
+            padding: 12px 30px;\
+            text-decoration: none;\
+            font-weight: bold;\
+            border-radius: 5px;\
+            transition: transform 0.3s, background-color 0.3s;\
+            border: 2px solid transparent;\
+        \}\
+\
+        .btn:hover \{\
+            background-color: transparent;\
+            border-color: var(--gold);\
+            color: var(--gold);\
+            transform: scale(1.05);\
+        \}\
+\
+        /* --- \uc0\u36890 \u29992 \u20869 \u23481 \u21306  --- */\
+        .container \{\
+            max-width: 1200px;\
+            margin: 0 auto;\
+            padding: 60px 20px;\
+        \}\
+\
+        .section-title \{\
+            text-align: center;\
+            font-size: 2.5rem;\
+            color: var(--red-primary);\
+            margin-bottom: 40px;\
+            position: relative;\
+        \}\
+\
+        /* \uc0\u26631 \u39064 \u19979 \u30340 \u35013 \u39280 \u32447  */\
+        .section-title::after \{\
+            content: '';\
+            width: 100px;\
+            height: 3px;\
+            background: var(--gold);\
+            position: absolute;\
+            bottom: -10px;\
+            left: 50%;\
+            transform: translateX(-50%);\
+        \}\
+\
+        /* --- \uc0\u33756 \u21333 \u23637 \u31034  --- */\
+        .menu-grid \{\
+            display: grid;\
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));\
+            gap: 30px;\
+        \}\
+\
+        .menu-card \{\
+            background: white;\
+            border-radius: 10px;\
+            overflow: hidden;\
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);\
+            transition: transform 0.3s;\
+        \}\
+\
+        .menu-card:hover \{\
+            transform: translateY(-10px);\
+        \}\
+\
+        .menu-card img \{\
+            width: 100%;\
+            height: 200px;\
+            object-fit: cover;\
+        \}\
+\
+        .menu-card-content \{\
+            padding: 20px;\
+        \}\
+\
+        .menu-card-content h3 \{\
+            color: var(--red-secondary);\
+            margin-bottom: 10px;\
+        \}\
+\
+        .price \{\
+            color: var(--red-light);\
+            font-weight: bold;\
+            font-size: 1.2rem;\
+            float: right;\
+        \}\
+\
+        /* --- \uc0\u20851 \u20110 \u25105 \u20204  --- */\
+        #about \{\
+            background-color: #fff;\
+        \}\
+\
+        .about-content \{\
+            display: flex;\
+            align-items: center;\
+            gap: 40px;\
+            flex-wrap: wrap;\
+        \}\
+\
+        .about-text \{\
+            flex: 1;\
+            min-width: 300px;\
+        \}\
+\
+        .about-img \{\
+            flex: 1;\
+            min-width: 300px;\
+        \}\
+\
+        .about-img img \{\
+            width: 100%;\
+            border-radius: 10px;\
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);\
+        \}\
+\
+        /* --- \uc0\u35746 \u24231 \u34920 \u21333  --- */\
+        .reservation-form \{\
+            max-width: 600px;\
+            margin: 0 auto;\
+            background: white;\
+            padding: 30px;\
+            border-radius: 10px;\
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);\
+        \}\
+\
+        .form-group \{\
+            margin-bottom: 20px;\
+        \}\
+\
+        .form-group label \{\
+            display: block;\
+            margin-bottom: 5px;\
+            color: var(--red-primary);\
+            font-weight: bold;\
+        \}\
+\
+        .form-group input, .form-group select \{\
+            width: 100%;\
+            padding: 10px;\
+            border: 1px solid #ddd;\
+            border-radius: 5px;\
+            font-family: inherit;\
+        \}\
+\
+        /* --- \uc0\u39029 \u33050  --- */\
+        footer \{\
+            background-color: var(--red-primary);\
+            color: var(--text-light);\
+            text-align: center;\
+            padding: 30px 20px;\
+        \}\
+\
+        .footer-info \{\
+            display: flex;\
+            justify-content: space-around;\
+            flex-wrap: wrap;\
+            margin-bottom: 20px;\
+        \}\
+\
+        .footer-item \{\
+            margin: 10px;\
+        \}\
+\
+        .copyright \{\
+            border-top: 1px solid rgba(255,255,255,0.2);\
+            padding-top: 20px;\
+            font-size: 0.9rem;\
+        \}\
+    </style>\
+</head>\
+<body>\
+\
+    <!-- \uc0\u23548 \u33322 \u26639  -->\
+    <header>\
+        <div class="logo">\uc0\u38182 \u33203 \u22346 </div>\
+        <nav>\
+            <ul>\
+                <li><a href="#home">\uc0\u39318 \u39029 </a></li>\
+                <li><a href="#menu">\uc0\u21697 \u37492 </a></li>\
+                <li><a href="#about">\uc0\u20856 \u25925 </a></li>\
+                <li><a href="#reservation">\uc0\u35746 \u24231 </a></li>\
+                <li><a href="#contact">\uc0\u23547 \u36857 </a></li>\
+            </ul>\
+        </nav>\
+    </header>\
+\
+    <!-- \uc0\u20027 \u27178 \u24133  -->\
+    <section class="hero" id="home">\
+        <h1>\uc0\u38182 \u33203 \u22346 </h1>\
+        <p>\uc0\u19968 \u31658 \u39135 \u65292 \u19968 \u29922 \u39278 \u65292 \u30342 \u26159 \u39118 \u38597 </p>\
+        <a href="#reservation" class="btn">\uc0\u39044 \u32422 \u38597 \u24231 </a>\
+    </section>\
+\
+    <!-- \uc0\u33756 \u21697 \u23637 \u31034  -->\
+    <section id="menu" class="container">\
+        <h2 class="section-title">\uc0\u25307 \u29260 \u29645 \u39312 </h2>\
+        <div class="menu-grid">\
+            <!-- \uc0\u33756 \u21697  1 -->\
+            <div class="menu-card">\
+                <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?ixlib=rb-4.0.3&auto=format&fit=crop&w=687&q=80" alt="\uc0\u32418 \u28903 \u29422 \u23376 \u22836 ">\
+                <div class="menu-card-content">\
+                    <h3>\uc0\u32418 \u28903 \u29422 \u23376 \u22836  <span class="price">\'a588</span></h3>\
+                    <p>\uc0\u32933 \u23273 \u40092 \u39321 \u65292 \u20837 \u21475 \u21363 \u21270 \u65292 \u20256 \u25215 \u28142 \u25196 \u32463 \u20856 \u12290 </p>\
+                </div>\
+            </div>\
+            <!-- \uc0\u33756 \u21697  2 -->\
+            <div class="menu-card">\
+                <img src="https://images.unsplash.com/photo-1567529692333-de9fd6772897?ixlib=rb-4.0.3&auto=format&fit=crop&w=686&q=80" alt="\uc0\u28165 \u33976 \u40072 \u40060 ">\
+                <div class="menu-card-content">\
+                    <h3>\uc0\u28165 \u33976 \u40072 \u40060  <span class="price">\'a5128</span></h3>\
+                    <p>\uc0\u32905 \u36136 \u38634 \u30333 \u65292 \u21407 \u27713 \u21407 \u21619 \u65292 \u23613 \u26174 \u39135 \u26448 \u26412 \u30495 \u12290 </p>\
+                </div>\
+            </div>\
+            <!-- \uc0\u33756 \u21697  3 -->\
+            <div class="menu-card">\
+                <img src="https://images.unsplash.com/photo-1569058242253-92a9c755a0ec?ixlib=rb-4.0.3&auto=format&fit=crop&w=687&q=80" alt="\uc0\u34809 \u40644 \u27748 \u21253 ">\
+                <div class="menu-card-content">\
+                    <h3>\uc0\u34809 \u40644 \u27748 \u21253  <span class="price">\'a568</span></h3>\
+                    <p>\uc0\u30382 \u34180 \u27748 \u27987 \u65292 \u40092 \u32654 \u33267 \u26497 \u65292 \u37329 \u38517 \u31179 \u26085 \u20043 \u21619 \u12290 </p>\
+                </div>\
+            </div>\
+        </div>\
+    </section>\
+\
+    <!-- \uc0\u20851 \u20110 \u25105 \u20204  -->\
+    <section id="about" class="container">\
+        <h2 class="section-title">\uc0\u22346 \u38388 \u20856 \u25925 </h2>\
+        <div class="about-content">\
+            <div class="about-text">\
+                <p>\uc0\u38182 \u33203 \u22346 \u22987 \u20110 \u28165 \u26411 \u65292 \u25215 \u34989 \u23467 \u24311 \u24481 \u33203 \u20043 \u31934 \u39635 \u65292 \u34701 \u27719 \u27743 \u21335 \u24066 \u20117 \u20043 \u39118 \u21619 \u12290 \u25105 \u20204 \u22362 \u25345 \'93\u19981 \u26102 \u19981 \u39135 \'94\u65292 \u39034 \u24212 \u33410 \u27668 \u21464 \u21270 \u65292 \u29956 \u36873 \u26368 \u26032 \u40092 \u30340 \u39135 \u26448 \u12290 </p>\
+                <br>\
+                <p>\uc0\u22312 \u36825 \u37324 \u65292 \u27599 \u19968 \u36947 \u33756 \u19981 \u20165 \u26159 \u21619 \u34174 \u30340 \u20139 \u21463 \u65292 \u26356 \u26159 \u19968 \u27425 \u25991 \u21270 \u30340 \u22238 \u24402 \u12290 \u26417 \u32418 \u38417 \u24178 \u65292 \u38738 \u30742 \u40667 \u29926 \u65292 \u36992 \u24744 \u20849 \u36212 \u19968 \u22330 \u31359 \u36234 \u30334 \u24180 \u30340 \u21619 \u35273 \u30427 \u23476 \u12290 </p>\
+            </div>\
+            <div class="about-img">\
+                <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="\uc0\u39184 \u21381 \u29615 \u22659 ">\
+            </div>\
+        </div>\
+    </section>\
+\
+    <!-- \uc0\u22312 \u32447 \u35746 \u24231  -->\
+    <section id="reservation" class="container">\
+        <h2 class="section-title">\uc0\u39044 \u35746 \u24109 \u20301 </h2>\
+        <div class="reservation-form">\
+            <form action="#" method="POST">\
+                <div class="form-group">\
+                    <label for="name">\uc0\u36149 \u22995 </label>\
+                    <input type="text" id="name" placeholder="\uc0\u35831 \u36755 \u20837 \u24744 \u30340 \u22995 \u27663 " required>\
+                </div>\
+                <div class="form-group">\
+                    <label for="phone">\uc0\u32852 \u32476 </label>\
+                    <input type="tel" id="phone" placeholder="\uc0\u35831 \u36755 \u20837 \u25163 \u26426 \u21495 \u30721 " required>\
+                </div>\
+                <div class="form-group">\
+                    <label for="date">\uc0\u26085 \u26399 </label>\
+                    <input type="date" id="date" required>\
+                </div>\
+                <div class="form-group">\
+                    <label for="guests">\uc0\u20154 \u25968 </label>\
+                    <select id="guests">\
+                        <option>2\uc0\u20301 </option>\
+                        <option>4\uc0\u20301 </option>\
+                        <option>6\uc0\u20301 </option>\
+                        <option>8\uc0\u20301 \u21450 \u20197 \u19978 </option>\
+                    </select>\
+                </div>\
+                <button type="submit" class="btn" style="width:100%; text-align:center;">\uc0\u30830 \u35748 \u39044 \u35746 </button>\
+            </form>\
+        </div>\
+    </section>\
+\
+    <!-- \uc0\u39029 \u33050  -->\
+    <footer id="contact">\
+        <div class="footer-info">\
+            <div class="footer-item">\
+                <h3>\uc0\u22320 \u22336 </h3>\
+                <p>\uc0\u21335 \u20140 \u24066 \u31206 \u28142 \u21306 \u22827 \u23376 \u24217 \u38182 \u33203 \u24055 18\u21495 </p>\
+            </div>\
+            <div class="footer-item">\
+                <h3>\uc0\u35746 \u39184 \u28909 \u32447 </h3>\
+                <p>025-8888-9999</p>\
+            </div>\
+            <div class="footer-item">\
+                <h3>\uc0\u33829 \u19994 \u26102 \u38388 </h3>\
+                <p>\uc0\u21320 \u24066  11:00 - 14:00</p>\
+                <p>\uc0\u26202 \u24066  17:00 - 22:00</p>\
+            </div>\
+        </div>\
+        <div class="copyright">\
+            &copy; 2026 \uc0\u38182 \u33203 \u22346  \u29256 \u26435 \u25152 \u26377  | \u35774 \u35745 \u65306 \u22269 \u39118 \u39184 \u39278 \
+        </div>\
+    </footer>\
+\
+</body>\
+</html>}
